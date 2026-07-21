@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Dusingizimana Innocent</h1>
+<h1 align="center">Hi 👋, I'm Innocent Dusingizimana </h1>
 <h3 align="center">Full-Stack Software Engineer | SaaS Developer | Hospitality & Property Management Systems</h3>
 
 <p align="center">
