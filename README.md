@@ -24,16 +24,11 @@
 
 ### 🧑‍💻 About Me
 
-I'm a **Full-Stack Software Engineer** with 4+ years of experience building and deploying production business software across **hospitality, property management, enterprise operations, and government training** sectors. I design end-to-end SaaS platforms — from database architecture to POS and reporting modules — using **React.js, Node.js, PHP, and Java**.
+I'm a **Full-Stack Software Engineer** with 4+ years of experience building and deploying production business software.
 
 I own projects across the full delivery lifecycle: requirements gathering, architecture, development, deployment, client onboarding, and end-user training — with growing expertise in **AI-assisted development workflows** to accelerate delivery.
 
-- 🔭 Currently building SaaS platforms for hospitality, property management, and government training systems
-- 🌱 Deepening expertise in AI-assisted development (Cursor, OpenAI tools, prompt engineering)
-- 🤝 Open to collaborating on SaaS, business automation, and full-stack projects
-- ⚡ Fun fact: I enjoy turning manual, paper-based workflows into clean digital systems!
 
----
 
 ### 🛠️ Tech Stack
 
